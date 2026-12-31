@@ -1,6 +1,6 @@
 cask "hwyl" do
-  version "0.1.0"
-  sha256 "098ddd6af38e31a42f1baa78cf1fb15ac75050fb9dd6652d01822ffba9b00191"
+  version "0.1.1"
+  sha256 "d08328f32f9f864988f3b8725f1a4929d4a7e5ae8426f0c0e86b07e9d9ac5e66"
 
   url "https://github.com/ChristienGuy/hwyl/releases/download/v#{version}/Hwyl-#{version}.dmg"
   name "Hwyl"
